@@ -966,10 +966,10 @@
   resolved "https://registry.yarnpkg.com/@rtsao/scc/-/scc-1.1.0.tgz#927dd2fae9bc3361403ac2c7a00c32ddce9ad7e8"
   integrity sha512-zt6OdqaDoOnJ1ZYsCYGt9YmWzDXl4vQdKTyJev62gFhRGKdx7mcT54V9KIjg+d2wi9EXsPvAPKe7i7WjfVWB8g==
 
-"@salesforce/core@^9.6.0":
-  version "9.6.0"
-  resolved "https://registry.yarnpkg.com/@salesforce/core/-/core-9.6.0.tgz#7b5427beb5693c5555dbbdd900df332db9f94bd5"
-  integrity sha512-zaKpx/G5ECPPTAD/V9qHsYEXA7Q74KmuUHUyKNMDZts5L6j4SwcJOIjSkOSQQNstQQt0sbaVuY8vEUne+xYjKw==
+"@salesforce/core@^9.6.5":
+  version "9.6.5"
+  resolved "https://registry.yarnpkg.com/@salesforce/core/-/core-9.6.5.tgz#f4576bc20e08f4c0bd09445d8a0521163a7f584d"
+  integrity sha512-l7WmeXJdoarfT+RQiGh9rar3NhvE0VM7L2c99gnRQfF8K9h3FPPA81J7YJYeKZLWYQCLqFPMt5HorM3zVEBZ5A==
   dependencies:
     "@jsforce/jsforce-node" "^3.12.0"
     "@salesforce/kit" "^4.0.0"
