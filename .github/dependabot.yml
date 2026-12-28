@@ -4,7 +4,7 @@ updates:
     directory: '/'
     schedule:
       interval: 'weekly'
-      # before the plugins, so that they pick up a new release on Sunday
+      # first in the week, so that the plugins pick up a new release
       day: 'saturday'
       time: '22:00'
       timezone: 'Europe/Berlin'
@@ -18,7 +18,7 @@ updates:
         - 'isomorphic-git'
     labels:
       - 'dependencies'
-    open-pull-requests-limit: 50
+    open-pull-requests-limit: 5
     groups:
       # one pull request for all minor and patch updates of development dependencies
       dev-dependencies:
@@ -43,6 +43,7 @@ updates:
     directory: '/'
     schedule:
       interval: 'weekly'
+      # same day as the npm updates
       day: 'saturday'
       time: '22:00'
       timezone: 'Europe/Berlin'
