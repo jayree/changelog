@@ -57,7 +57,7 @@ export default async function printChangeLog(
       marked.use(markedTerminal({ emoji: false, tab: 2 }));
       tokens.unshift(marked.lexer(`# Changelog for '${name}':`)[0]);
       await fs.writeJson(versionFile, { version: parsedVersion });
-      return await marked.parser(tokens);
+      return marked.parser(tokens);
     }
   } catch (error) {
     logger.debug(error);
