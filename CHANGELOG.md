@@ -1,3 +1,10 @@
+## [1.2.51](https://github.com/jayree/changelog/compare/1.2.50...1.2.51) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump es-toolkit from 1.46.1 to 1.54.0 ([#1237](https://github.com/jayree/changelog/issues/1237)) ([95b31a8](https://github.com/jayree/changelog/commit/95b31a8789afe78fb60988ef1148bec76724d22b))
+
 ## [1.2.50](https://github.com/jayree/changelog/compare/1.2.49...1.2.50) (2026-12-28)
 
 
