@@ -1,3 +1,10 @@
+## [1.2.49](https://github.com/jayree/changelog/compare/v1.2.48...1.2.49) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([#1220](https://github.com/jayree/changelog/issues/1220)) ([ecec44e](https://github.com/jayree/changelog/commit/ecec44ef1fce825787d55736b94b01591040d3ae))
+
 # Changelog
 
 ## [1.2.48](https://github.com/jayree/changelog/compare/v1.2.47...v1.2.48) (2026-11-26)
