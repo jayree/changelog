@@ -1,3 +1,10 @@
+## [1.2.52](https://github.com/jayree/changelog/compare/1.2.51...1.2.52) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump marked from 18.2.1 to 18.4.1 ([#1239](https://github.com/jayree/changelog/issues/1239)) ([1cfda69](https://github.com/jayree/changelog/commit/1cfda694f9430e9d5b6bb39fd0e0da6c9a46e526))
+
 ## [1.2.51](https://github.com/jayree/changelog/compare/1.2.50...1.2.51) (2026-12-28)
 
 
