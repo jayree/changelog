@@ -4,6 +4,7 @@
  * Licensed under the BSD 3-Clause license.
  * For full license text, see LICENSE.txt file in the repo root or https://opensource.org/licenses/BSD-3-Clause
  */
+import { join } from 'node:path';
 import { afterEach, beforeEach, describe, it } from 'mocha';
 import { expect } from 'chai';
 import fs from 'fs-extra';
@@ -36,13 +37,13 @@ describe('printChangeLog', () => {
     writeJsonVersionStub = sinon.stub(fs, 'writeJson');
 
     readJsonPackageStub
-      .withArgs(`${pluginRootPath}/package.json`)
+      .withArgs(join(pluginRootPath, 'package.json'))
       .resolves({ name: pluginName, version: pluginVersion });
 
-    readFileChangeLogStub.withArgs(`${pluginRootPath}/CHANGELOG.md`, 'utf8').resolves(changeLog);
+    readFileChangeLogStub.withArgs(join(pluginRootPath, 'CHANGELOG.md'), 'utf8').resolves(changeLog);
 
-    ensureFileVersionStub.withArgs(`${cacheDir}/${pluginName}/version`).resolves();
-    writeJsonVersionStub.withArgs(`${cacheDir}/${pluginName}/version`, { version: pluginVersion }).resolves();
+    ensureFileVersionStub.withArgs(join(cacheDir, pluginName, 'version')).resolves();
+    writeJsonVersionStub.withArgs(join(cacheDir, pluginName, 'version'), { version: pluginVersion }).resolves();
   });
 
   afterEach(() => {
@@ -50,21 +51,21 @@ describe('printChangeLog', () => {
   });
 
   it('should return the parsed changelog when the local version is different from the plugin version', async () => {
-    readJsonVersionStub.withArgs(`${cacheDir}/${pluginName}/version`).resolves({ version: '0.0.1' });
+    readJsonVersionStub.withArgs(join(cacheDir, pluginName, 'version')).resolves({ version: '0.0.1' });
 
     const result = await printChangeLog(cacheDir, pluginRootPath);
     expect(result).to.equal(expectedResult);
   });
 
   it('should return the parsed changelog when the local version does not exist', async () => {
-    readJsonVersionStub.withArgs(`${cacheDir}/${pluginName}/version`).throws(new Error());
+    readJsonVersionStub.withArgs(join(cacheDir, pluginName, 'version')).throws(new Error());
 
     const result = await printChangeLog(cacheDir, pluginRootPath);
     expect(result).to.equal(expectedResult);
   });
 
   it('should return undefined when the local version is the same as the plugin version', async () => {
-    readJsonVersionStub.withArgs(`${cacheDir}/${pluginName}/version`).resolves({ version: pluginVersion });
+    readJsonVersionStub.withArgs(join(cacheDir, pluginName, 'version')).resolves({ version: pluginVersion });
 
     const result = await printChangeLog(cacheDir, pluginRootPath);
     // eslint-disable-next-line @typescript-eslint/no-unused-expressions
@@ -72,7 +73,7 @@ describe('printChangeLog', () => {
   });
 
   it('should handle errors and return undefined', async () => {
-    readJsonPackageStub.withArgs(`${pluginRootPath}/package.json`).throws(new Error('File not found'));
+    readJsonPackageStub.withArgs(join(pluginRootPath, 'package.json')).throws(new Error('File not found'));
 
     const result = await printChangeLog(cacheDir, pluginRootPath);
     // eslint-disable-next-line @typescript-eslint/no-unused-expressions
