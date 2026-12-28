@@ -1,3 +1,10 @@
+## [1.2.54](https://github.com/jayree/changelog/compare/1.2.53...1.2.54) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump marked-terminal from 8.0.0 to 8.0.4 ([#1246](https://github.com/jayree/changelog/issues/1246)) ([8ff9bc4](https://github.com/jayree/changelog/commit/8ff9bc4312a40389615d055236c17350dd26fb38))
+
 ## [1.2.53](https://github.com/jayree/changelog/compare/1.2.52...1.2.53) (2026-12-28)
 
 
