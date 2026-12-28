@@ -1,3 +1,10 @@
+## [1.2.50](https://github.com/jayree/changelog/compare/1.2.49...1.2.50) (2026-12-28)
+
+
+### Bug Fixes
+
+* **deps:** bump websocket-driver from 0.7.5 to 0.8.3 ([#1221](https://github.com/jayree/changelog/issues/1221)) ([f070960](https://github.com/jayree/changelog/commit/f0709606c8e1ce06a2f5879567786855da3235e2))
+
 ## [1.2.49](https://github.com/jayree/changelog/compare/v1.2.48...1.2.49) (2026-12-28)
 
 
